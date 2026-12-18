@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://siddhi-vinayak-girls-pg.vercel.app/sitemap.xml
