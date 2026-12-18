@@ -1,2 +1,6 @@
 resources/
 .freebuff/
+node_modules/
+.vercel/
+.env
+.env.local
