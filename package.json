@@ -1,9 +1,0 @@
-{
-  "name": "siddhi-vinayak-girls-pg",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Website for Siddhi Vinayak Girl's PG, Naya Bas, Alwar",
-  "dependencies": {
-    "nodemailer": "^10.6.7"
-  }
-}
